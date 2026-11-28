@@ -1,0 +1,158 @@
+(footprint "TJA1050_Module_6Pin_THT_22x11p5_corrected"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "TJA1050 CAN module, 22 x 11.5 mm; CANH and CANL on right edge as in reference image")
+	(property "Reference" "REF**"
+		(at 0 -7 0)
+		(layer "F.SilkS")
+		(uuid "6bcde5b0-a848-4407-b988-5dbd481a1ce0")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "TJA1050_CAN_Module"
+		(at 0 7 0)
+		(layer "F.Fab")
+		(uuid "80f7f8b6-09d7-4486-9116-f500ffae5e85")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8d604dee-af1b-4180-b64a-e125e7b545e0")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4e58c37c-8c72-4863-8a13-8902c4987f84")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_rect
+		(start -11 -5.75)
+		(end 11 5.75)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "c353373b-6c39-42bf-9025-8f687515e310")
+	)
+	(fp_rect
+		(start -11 -5.75)
+		(end 11 5.75)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "cee2c3bc-395c-4278-9267-192f51568f43")
+	)
+	(fp_text user "CANL"
+		(at 8.3 1.27 90)
+		(layer "F.Fab")
+		(uuid "099b7e95-a335-4b16-a55b-fc997a8919d7")
+		(effects
+			(font
+				(size 0.65 0.65)
+				(thickness 0.1)
+			)
+		)
+	)
+	(fp_text user "CANH"
+		(at 8.3 -1.27 90)
+		(layer "F.Fab")
+		(uuid "0f6b4ce2-a183-40f8-b615-47ecb171e91a")
+		(effects
+			(font
+				(size 0.65 0.65)
+				(thickness 0.1)
+			)
+		)
+	)
+	(fp_text user "VCC TX RX GND"
+		(at -8.7 0 90)
+		(layer "F.Fab")
+		(uuid "c0f2aeaf-a41c-40d6-ad77-40aacd68793d")
+		(effects
+			(font
+				(size 0.58 0.58)
+				(thickness 0.1)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 9.5 -1.27)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "65627262-94b9-46a0-8811-dc6467d57c25")
+	)
+	(pad "2" thru_hole circle
+		(at 9.5 1.27)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "b9028791-5ab4-4447-8695-4d261b291a0a")
+	)
+	(pad "3" thru_hole circle
+		(at -9.5 -3.81)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "61af1faa-0f60-49d4-93cd-83d51ee53418")
+	)
+	(pad "4" thru_hole circle
+		(at -9.5 -1.27)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "a63694e4-fed3-4454-adce-a8d90f7a68e5")
+	)
+	(pad "5" thru_hole circle
+		(at -9.5 1.27)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "055e27eb-c178-45c9-adf3-ebe8c32affeb")
+	)
+	(pad "6" thru_hole circle
+		(at -9.5 3.81)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "c03f50b8-20ce-41b4-9d29-1f731cecf761")
+	)
+	(embedded_fonts no)
+)
